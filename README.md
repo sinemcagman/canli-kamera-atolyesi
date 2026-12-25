@@ -12,6 +12,30 @@ Python ile Programlama dersinin son atölyesi. Kamera görüntüsüne (ya da ör
 | 4 | `adim4_pelerin.py` | Seçilen renkteki kumaşın yerine boş odayı koyar |
 | 5 | `adim5_efektim.py` | Pop-art, Termal ve Dalga efektlerini gösterir |
 
+## Örnek görüntüler
+
+Görüntüler, `ornek/oda.mp4` videosundan programın fonksiyonlarıyla üretildi.
+
+### Filtreler
+
+![Altı filtre aynı karede](gorseller/filtreler.png)
+
+### Hareket dedektörü
+
+Kişi yürürken çerçeve çıkar, kıpırdamadan durunca hareket %0 olur.
+
+![Yürüyen ve duran kişi](gorseller/hareket.png)
+
+### Görünmezlik pelerini
+
+Üstte kameranın gördüğü, altta programın çıktısı.
+
+![Yeşil kumaşın yerinde boş oda görünüyor](gorseller/pelerin.png)
+
+### Efektler
+
+![Pop-art, Termal ve Dalga](gorseller/efektler.png)
+
 ## Kurulum
 
 ```
@@ -54,6 +78,7 @@ Yazılan fonksiyonları kamera gerekmeden denetler. Beklenen sonuç: `7 / 7 tama
 src/core/   görüntü işlemleri: filtreler, hareket, pelerin, efektler
 src/gui/    kamera ya da videodan kare okuma, pencerede gösterme
 ornek/      örnek video
+gorseller/  README görselleri
 ```
 
 ## Gizlilik
